@@ -1,2 +1,1 @@
-# html-css-full-course
-Completed the full HTML &amp; CSS course by Bro Code. Now focusing on practicing, building projects, and improving my frontend development skills! 🚀
+A complete collection of HTML and CSS concepts learned through the Bro Code tutorial. This repository contains practical examples, coding exercises, and hands-on practice covering the fundamentals of frontend web development. Built to strengthen my skills in HTML, CSS, and responsive web design.
