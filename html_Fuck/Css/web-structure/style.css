@@ -1,0 +1,76 @@
+
+header{
+  background-color: rgb(199, 187, 187);
+  text-align: center;
+  margin: 0%;
+  padding: 25px;
+
+}
+
+.navbar{
+  background-color: rgb(67, 64, 64);
+  height: 50px;
+
+}
+
+
+.navbar ul{
+  list-style-type: none;
+  background-color: hsl(0, 3%, 59%);
+  padding: 0%;
+  margin: 0%;
+  overflow: hidden;
+
+  
+}
+
+.navbar a{
+  color: white;
+  text-decoration: none;
+  padding: 15px;
+  display: block;
+  text-align: center;
+
+}
+
+.navbar a:hover{
+    background-color: hsl(0, 4%, 40%);
+  
+}
+
+.navbar li{
+  float: left;
+}
+
+
+aside{
+  float: left;
+  width: 20%;
+}
+
+section{
+  float: left;
+  width: 40%;
+}
+
+article{
+  float: left;
+  width: 40%;
+  
+}
+
+footer{
+  text-align: center;
+  display: block;
+  background-color: rgb(185, 179, 179);
+  padding: 25px;
+  clear: both;
+}
+
+
+@media screen and (max-width:600px){
+  aside, section, article{
+    width: 100%;
+  }
+  
+}

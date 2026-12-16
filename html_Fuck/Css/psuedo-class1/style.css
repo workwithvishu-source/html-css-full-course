@@ -1,0 +1,11 @@
+li:hover{
+  background-color: rgb(230, 230, 98);
+}
+
+li:not(:hover){
+  background-color: rgb(204, 188, 188);
+}
+
+li:nth-child(3n+1){
+  background-color: rgb(240, 240, 83);
+}

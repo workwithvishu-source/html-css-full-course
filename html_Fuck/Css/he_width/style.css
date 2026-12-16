@@ -1,0 +1,21 @@
+* {
+  box-sizing: border-box;
+
+}
+
+.container{
+  background-color: rgb(136, 148, 136);
+  height: 100vh;
+}
+
+.box{
+  border: 2px solid;
+  height: auto;
+  width: auto;
+  padding: 25px;
+  float: left;
+  text-align: center;
+  max-height: 50%;
+  
+  
+}

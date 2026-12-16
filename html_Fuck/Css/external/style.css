@@ -1,0 +1,35 @@
+body{
+  background-color: black;
+}
+
+/* h1{
+  color: white;
+}
+
+#p1{
+  color: red;
+}
+
+#p2{
+  color: blue;
+}
+
+#p3{
+  color: yellow;
+}
+
+#p4{
+  color: green;
+} */
+
+h1{
+  color: aqua;
+}
+
+.odd{
+  color: red;
+}
+
+.even{
+  color: white;
+}
