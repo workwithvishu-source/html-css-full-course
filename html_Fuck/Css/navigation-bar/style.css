@@ -1,0 +1,36 @@
+h1{
+  text-align: center;
+}
+
+.navbar ul{
+  list-style-type: none;
+  background-color: hsl(0, 3%, 59%);
+  padding: 0%;
+  margin: 0%;
+  overflow: hidden;
+
+  
+}
+
+main{
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.navbar a{
+  color: white;
+  text-decoration: none;
+  padding: 15px;
+  display: block;
+  text-align: center;
+
+}
+
+.navbar a:hover{
+    background-color: hsl(0, 4%, 40%);
+  
+}
+
+.navbar li{
+  float: left;
+}

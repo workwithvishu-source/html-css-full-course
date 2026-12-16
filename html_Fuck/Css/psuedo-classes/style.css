@@ -1,0 +1,18 @@
+a:link{
+  color: rgb(110, 110, 210);
+}
+
+a:hover{
+  color: rgb(212, 199, 199);
+  font-size: 1em;
+}
+
+a:active{
+  color: rgb(86, 86, 222);
+  font-size: 1em;
+
+}
+
+a:visited{
+  color: rgb(185, 162, 162);
+}

@@ -1,0 +1,15 @@
+  h1{
+    border: 3px solid rgb(171, 47, 47) ;
+    border-radius: 15px;
+    background-color: bisque;
+  }
+
+  p{
+    border-bottom: 3px solid rgb(171, 47, 47);
+    border-left: 3px dotted rgb(61, 75, 181);
+    border-right: 3px dotted rgb(149, 152, 71);
+    border-top: 3px solid rgb(149, 152, 71);
+
+    border-radius: 10px;
+
+  }

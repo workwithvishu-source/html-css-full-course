@@ -1,0 +1,15 @@
+div{
+  background-color: rgb(207, 85, 61);
+  height: 100px;
+  width: 100px;
+  display: inline-block;
+  visibility: hidden;
+}
+
+span{
+  background-color: skyblue;
+  height: 100px;
+  width: 100px;
+  display: inline-block;
+
+}

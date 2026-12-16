@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <a href="page2.html">
+    <button style="background-color: aliceblue; color: black; font-size: 16px;">Hey, Click ME</button>
+
+    <br>
+    <br>
+    
+  </a>
+
+  <button onclick="dosomething()" style="font-size: 16px; background-color: aqua; color: black; border-radius: 10px;" >Click Me</button>
+
+  <p id="greeting">Hello</p>
+
+  <script>
+    function dosomething(){
+      document.getElementById("greeting").innerHTML = "Good Bye"
+
+    }
+
+  </script>
+</body>
+</html>

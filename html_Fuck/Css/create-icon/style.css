@@ -1,0 +1,29 @@
+.icons {
+    text-align: center;
+    
+}
+
+/* Twitter */
+.fa-twitter {
+    color: rgb(159, 149, 149);
+}
+
+/* YouTube */
+.fa-youtube {
+    color: red;
+}
+
+/* Home */
+.fa-house {
+    color: blue;
+}
+
+/* TikTok */
+.fa-tiktok {
+    color: black;
+}
+
+/* Optional spacing between icons */
+.icons i {
+    margin: 0 15px;
+}
